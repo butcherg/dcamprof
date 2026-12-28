@@ -12,6 +12,10 @@ http://rawpedia.rawtherapee.com/How_to_create_DCP_color_profiles
 
 ## Compilation
 
+Install the dependencies:
+* [LCMS2](http://www.littlecms.com/)
+* [libtiff](http://simplesystems.org/libtiff/)
+
 ### CMake Build
 
 ```
@@ -22,10 +26,6 @@ make
 The above uses GNU make; ninja also builds successfully.  Any cmake-recognized build system should work.
 
 ### Original Makefile Build
-
-Install the dependencies:
-* [LCMS2](http://www.littlecms.com/)
-* [libtiff](http://simplesystems.org/libtiff/)
 
 Enter the source code folder and run `make`:
 ```bash
